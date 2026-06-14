@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://resekschrothig.github.io/hong-kong-esim-china-usable/sitemap.xml
